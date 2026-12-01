@@ -2,7 +2,6 @@
 # Portfolio-1
 Mujtaba's portfolio, first edition.
 =======
-# Shivam Sharma — Portfolio
 
 Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Motion · Lenis
 
